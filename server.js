@@ -6,9 +6,7 @@ const app = express()
 
 const PORT = process.env.PORT || 5000
 
-app.get('/api/contacts', (req, res) => {
-  res.status(200).json({message :'Get all contacts', status: 'success'})
-})
+app.use('/api/contacts', require('./routes/contactRoutes'))
 
 
 app.listen(PORT, () => {
