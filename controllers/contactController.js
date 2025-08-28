@@ -1,6 +1,8 @@
 const asyncHandler = require("express-async-handler");
 
-
+//firatesfaye44_db_user
+//Fy3xUPQnTEs6NkxU
+// firo
 const getContacts = asyncHandler(async (req, res) => {
   res.status(200).json({ message: "Get all contacts" });
 })
